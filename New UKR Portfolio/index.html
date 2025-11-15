@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Моє Резюме</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+    const btn = document.getElementById('theme-toggle');
+    const body = document.body;
+
+    // Проверяем сохранённую тему
+    if (localStorage.getItem('theme') === 'dark') {
+        body.classList.add('dark-theme');
+        btn.innerText = '☀️ Світла';
+        btn.setAttribute('aria-pressed', 'true');
+    } else {
+        body.classList.remove('dark-theme');
+        btn.innerText = '🌙 Темна';
+        btn.setAttribute('aria-pressed', 'false');
+    }
+
+    btn.addEventListener('click', () => {
+        const isDark = body.classList.toggle('dark-theme');
+
+        if (isDark) {
+            localStorage.setItem('theme', 'dark');
+            btn.innerText = '☀️ Світла';
+            btn.setAttribute('aria-pressed', 'true');
+        } else {
+            localStorage.setItem('theme', 'light');
+            btn.innerText = '🌙 Темна';
+            btn.setAttribute('aria-pressed', 'false');
+        }
+    });
+});
+</script>
+
+<body>
+
+<!-- ===== HEADER ===== -->
+<header class="header">
+    <button id="theme-toggle" class="theme-btn">Тема</button>
+    <h1 class="resume-title">Моє Резюме</h1>
+</header>
+
+<!-- ===== HERO / MAIN INFO ===== -->
+<section class="hero">
+    <div class="hero-content">
+
+        <div class="hero-photo">
+            <img src="Avatar.jpg" alt="My Photo">
+        </div>
+
+        <div class="hero-text">
+            <h2 class="name">Швабер Андрій Едуардович</h2>
+            <p class="position">UX/UI Designer & Junior / Trainee Frontend Developer</p>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- ===== ABOUT ME ===== -->
+<section class="about">
+    <h2>Про мене</h2>
+    <p>Я UX/UI Web-Designer з досвідом у 1 рік, створення дизайнів сайтів та мобільних додатків. Також я початківець у веб-розробці з впевненими знаннями та навичками.</p>
+
+    <h3>Моя мета</h3>
+    <p>Удосконалити навички дизайну та навчитись перетворювати його в повноцінні робочі продукти. Хочу працювати та розвиватись у команді розробників і дизайнерів.</p>
+</section>
+
+<!-- ===== WEB DEVELOPMENT SKILLS ===== -->
+<section class="skills">
+    <h2>Web Development</h2>
+
+    <h3>Мови та навички</h3>
+    <ul>
+        <li>HTML5 — високий рівень</li>
+        <li>CSS3, Flexbox, Grid, SASS/SCSS — високий рівень</li>
+        <li>JavaScript, jQuery, ES6 — середній рівень</li>
+        <li>Bootstrap</li>
+    </ul>
+
+    <h3>Також знайомий</h3>
+    <ul>
+        <li>React.js</li>
+        <li>Vue.js</li>
+        <li>Angular</li>
+    </ul>
+
+    <p>Знайомий мінімально, бо хочу повністю освоїти чистий JavaScript.</p>
+
+    <!-- OTHER SKILLS -->
+    <h3>Інші навички</h3>
+    <ul>
+        <li>Figma</li>
+        <li>WordPress</li>
+        <li>Git / GitHub</li>
+        <li>VS Code</li>
+        <li>Sublime Text</li>
+        <li>DevTools</li>
+        <li>Семантична та адаптивна верстка</li>
+        <li>Responsive design, кросбраузерність, кросплатформеність</li>
+        <li>Уважність, відповідальність, самостійність</li>
+    </ul>
+</section>
+
+<!-- ===== UI/UX SKILLS ===== -->
+<section class="design-skills">
+    <h2>UI/UX Design</h2>
+    <ul>
+        <li>Дизайн у Figma (Advanced)</li>
+        <li>Auto-layout, компоненти, прототипування (low-fi / hi-fi)</li>
+        <li>UI-kit, дизайн-системи</li>
+        <li>Типографіка, сітка, колір</li>
+        <li>Мобільні та веб-інтерфейси</li>
+        <li>Glass UI, неон, мінімалізм</li>
+    </ul>
+
+    <h3>Що я вмію</h3>
+    <ul>
+        <li>Створення дизайнів лендингів, сайтів послуг, e-commerce</li>
+        <li>Повні інтерфейси в Figma: структура, прототипи, UI-kit</li>
+        <li>Адаптиви (desktop / tablet / mobile)</li>
+        <li>Підготовка макетів для розробника</li>
+        <li>Робота з компонентами, Auto-layout, інтерактивами</li>
+        <li>Аналіз конкурентів та покращення UX</li>
+    </ul>
+</section>
+
+<!-- ===== LANGUAGES ===== -->
+<section class="languages">
+    <h2>Мови</h2>
+    <ul>
+        <li>Українська — Рідна</li>
+        <li>Російська — Вільно</li>
+        <li>Англійська — Вище середньогоB2</li>
+    </ul>
+</section>
+
+<!-- ===== EXPERIENCE ===== -->
+<section class="experience">
+    <h2>Досвід роботи</h2>
+    <p> <strong>UI/UX дизайном</strong> займаюся 1 рік, приклад своїх робіт покажу при зустрічі, є реалізовані проєкти для себе та клієнтів.<br>
+        <strong>Web Development</strong> — без комерційного досвіду, але маю практику на пет-проєктах, сайтах та програгамах які не мали комерційного продовження.</p>
+</section>
+
+<!-- ===== SCHEDULE ===== -->
+<section class="schedule">
+    <h2>Графік роботи</h2>
+    <p>Готовий працювати повний робочий день, повністю віддалено. Розгляну будь-які пропозиції.</p>
+</section>
+
+<!-- ===== CONTACTS ===== -->
+<section class="contacts">
+    <h2>Контакти</h2>
+    <ul>
+        <li>Email: shvaberandrey@gmail.com</li>
+        <li>Email: shvaberandrey2@gmail.com</li>
+        <li><a href="https://www.instagram.com/andrey16.01" target="_blank">Instagram</a></li>
+        <li><a href="https://www.facebook.com/andrey.shvaber" target="_blank">Facebook</a></li>
+        <li>Telegram: @AndreyShvaber</li>
+        <li>📱 +380 50 558 04 07</li>
+        <li><a href="https://github.com/ShvaberAndrey" target="_blank">GitHub</a></li>
+    </ul>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+    <p>© 2025 Andrey Shvaber | UI/UX Designer & Junior Frontend Developer</p>
+</footer>
+
+</body>
+</html>
